@@ -265,6 +265,9 @@
     <string name="heat_protection_notification_title">Device too hot, charging paused</string>
     <string name="heat_protection_notification_text">Battery temperature is %1$s. The charger is powering the tablet directly and charging will resume once it cools down.</string>
     <string name="heat_protection_temperature" translatable="false">%1$.1f °C</string>
+    <string name="bypass_gamespace_title">Bypass charging for GameSpace games</string>
+    <string name="bypass_gamespace_summary">While a game added to GameSpace is running and a charger is connected, the charger powers the tablet directly without charging the battery. Turns off automatically at %1$d%%.</string>
+    <string name="bypass_gamespace_on_title">Bypass charging enabled for GameSpace game %1$s</string>
 
     <!-- Trademark notices and disclaimers of the MiraVision and Dolby pages -->
     <string name="disclaimer_miravision_trademark">MediaTek and MiraVision are trademarks of MediaTek Inc.</string>
