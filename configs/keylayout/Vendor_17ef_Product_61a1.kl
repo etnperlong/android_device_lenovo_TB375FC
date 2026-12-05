@@ -1,1 +1,14 @@
+#
+# Lenovo pen
+#
+# The pen firmware recognizes its button gestures itself and reports each as a
+# vendor HID Consumer usage; the kernel passes them on as KEY_UNKNOWN with the
+# usage in MSC_SCAN. Stock ZUI handles them in services.jar; map them to the
+# AOSP keys for the same actions. 0x0c0602 has not been observed.
 
+# Single click: screenshot
+key usage 0x0c0600 SYSRQ
+# Double click: back
+key usage 0x0c0601 BACK
+# Long press: recent apps
+key usage 0x0c0603 APP_SWITCH
