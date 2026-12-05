@@ -7,24 +7,24 @@
     <string name="app_name">裝置功能</string>
 
     <string name="device_parts_title">裝置功能</string>
-    <string name="device_parts_summary">螢幕色彩、影片畫質、Dolby Atmos、效能、配件、刷新率與觸控、RAM 擴充、充電</string>
+    <string name="device_parts_summary">螢幕色彩、影片畫質、記憶體擴充、杜比全景聲、效能、配件、更新率與觸控、充電</string>
     <string name="category_perf_memory_title">效能與記憶體</string>
-    <string name="ram_expansion_title">RAM 擴充</string>
+    <string name="ram_expansion_title">記憶體擴充</string>
     <string name="ram_expansion_summary">將閒置應用程式資料移至儲存空間以釋放 RAM</string>
     <string name="ram_expansion_description">將長時間未使用的應用程式資料從壓縮記憶體移至儲存空間，以釋放 RAM。會使用所選的儲存空間容量。重新啟動後變更才會生效。</string>
-    <string name="ram_expansion_size_title">RAM 擴充大小</string>
+    <string name="ram_expansion_size_title">記憶體擴充大小</string>
     <string name="ram_expansion_size_off">關閉</string>
     <string name="ram_expansion_status_title">狀態</string>
     <string name="ram_expansion_compressed_title">壓縮記憶體</string>
-    <string name="ram_expansion_compressed_summary">保留的資料：%1$s · 已使用的 RAM：%2$s</string>
-    <string name="ram_expansion_storage_title">RAM 擴充</string>
+    <string name="ram_expansion_compressed_summary">已儲存資料：%1$s · RAM 佔用：%2$s</string>
+    <string name="ram_expansion_storage_title">記憶體擴充</string>
     <string name="ram_expansion_storage_summary">目前有 %1$s 已移至儲存空間</string>
     <string name="ram_expansion_unavailable">無法使用</string>
     <string name="ram_expansion_pending_title">重新啟動以套用變更</string>
     <string name="ram_expansion_advanced_title">進階</string>
     <string name="ram_expansion_algorithm_title">壓縮演算法</string>
     <string name="ram_expansion_algorithm_lz4">LZ4（預設）</string>
-    <string name="ram_expansion_algorithm_zstd">zstd — 較小、較慢</string>
+    <string name="ram_expansion_algorithm_zstd">zstd — 壓縮率較高，速度較慢</string>
     <string name="ram_expansion_algorithm_lzo_rle">LZO-RLE</string>
     <string name="ram_expansion_algorithm_lzo">LZO</string>
     <string name="ram_expansion_recompression_title">重新壓縮閒置資料</string>
@@ -34,16 +34,16 @@
     <string name="ram_expansion_size_limited">可用儲存空間不足，無法設定高於 %1$s</string>
     <string name="ram_expansion_save">儲存</string>
     <string name="ram_expansion_unsaved_title">要儲存變更嗎？</string>
-    <string name="ram_expansion_unsaved_message">RAM 擴充的變更尚未儲存。</string>
+    <string name="ram_expansion_unsaved_message">記憶體擴充的變更尚未儲存。</string>
     <string name="ram_expansion_discard">捨棄</string>
     <string name="ram_expansion_restart_dialog_title">要重新啟動裝置嗎？</string>
     <string name="ram_expansion_restart_dialog_message">變更已儲存，重新啟動後才會生效。要立即重新啟動嗎？</string>
     <string name="ram_expansion_restart_now">立即重新啟動</string>
     <string name="ram_expansion_restart_later">稍後</string>
-    <string name="display_parts_title">刷新率與觸控</string>
-    <string name="display_parts_summary">閱讀模式刷新率、觸控靈敏度</string>
+    <string name="display_parts_title">更新率與觸控</string>
+    <string name="display_parts_summary">閱讀模式更新率、觸控靈敏度</string>
 
-    <string name="category_display_title">刷新率</string>
+    <string name="category_display_title">更新率</string>
     <string name="category_touch_title">觸控</string>
     <string name="accessories_title">配件設定</string>
     <string name="accessories_summary">設定 Lenovo 官方觸控筆、鍵盤和磁吸保護套</string>
@@ -53,17 +53,17 @@
     <string name="category_misc_title">其他</string>
 
     <string name="pen_refresh_cap_title">使用觸控筆時限制為 120 Hz</string>
-    <string name="pen_refresh_cap_summary">主動式觸控筆最高僅支援 120 Hz。聯想官方觸控筆透過藍牙連線期間，以及最後一次觸控筆輸入後 10 秒內，都會維持此限制。</string>
+    <string name="pen_refresh_cap_summary">主動式觸控筆最高僅支援 120 Hz。Lenovo 官方觸控筆透過藍牙連線期間，以及最後一次觸控筆輸入後 10 秒內，都會維持此限制。</string>
     <string name="reading_low_refresh_title">閱讀模式下使用 30 Hz</string>
-    <string name="reading_low_refresh_summary">開啟閱讀模式時降低刷新率</string>
+    <string name="reading_low_refresh_summary">開啟閱讀模式時降低更新率</string>
     <string name="reading_low_refresh_unavailable">閱讀模式無法使用</string>
     <string name="touch_sensitivity_title">觸控靈敏度</string>
     <string name="touch_sensitivity_low">防手掌誤觸（低）</string>
     <string name="touch_sensitivity_medium">標準（中）</string>
-    <string name="touch_sensitivity_high">增強跟手（高）</string>
+    <string name="touch_sensitivity_high">高靈敏（高）</string>
     <string name="touch_sensitivity_low_summary">加強防止手掌誤觸，適合書寫或將手掌放在螢幕上時使用</string>
     <string name="touch_sensitivity_medium_summary">預設的防手掌誤觸程度</string>
-    <string name="touch_sensitivity_high_summary">減少防手掌誤觸過濾，提升點按和滑動的跟手性，適合遊戲；手掌或螢幕邊緣可能更容易誤觸</string>
+    <string name="touch_sensitivity_high_summary">減少防手掌誤觸過濾，讓點擊與滑動反應更靈敏，適合遊戲使用；手掌或螢幕邊緣可能更容易誤觸</string>
     <string name="touch_sensitivity_unavailable">無法使用</string>
     <string name="smart_cover_title">磁吸保護套</string>
     <string name="smart_cover_summary">合上磁吸保護套時讓裝置進入休眠並鎖定</string>
@@ -109,7 +109,7 @@
     <string name="dolby_app_profiles_enabled_title">依應用程式切換模式</string>
     <string name="dolby_app_profiles_enabled_summary">應用程式播放音訊時，使用為其設定的模式</string>
     <string name="dolby_app_profiles_title">應用程式模式</string>
-    <string name="dolby_app_profiles_summary">為每個應用程式選擇模式。已知的音樂和影片應用程式預設使用音樂和電影模式。</string>
+    <string name="dolby_app_profiles_summary">為每個應用程式選擇模式。常見的音樂與影片應用程式預設為音樂和電影模式。</string>
     <string name="dolby_app_profile_default">預設模式</string>
 
     <string name="screen_color_title">螢幕色彩</string>
@@ -134,8 +134,8 @@
     <string name="color_temperature_cool">冷色</string>
     <string name="color_temperature_tip">在色環上輕觸或拖曳圓點以調整螢幕色調。選擇「標準」即可還原。</string>
     <string name="color_wheel_description">色溫色環</string>
-    <string name="color_adaptive_title">配合環境光線</string>
-    <string name="color_adaptive_summary">根據環境光線的顏色調整螢幕白色，讓觀看更舒適</string>
+    <string name="color_adaptive_title">環境色自適應</string>
+    <string name="color_adaptive_summary">根據環境光線的顏色調整螢幕白點，讓觀看更舒適</string>
     <string name="category_color_advanced_title">進階調整</string>
     <string name="color_saturation_title">飽和度</string>
     <string name="color_contrast_title">對比度</string>
@@ -146,7 +146,7 @@
     <string name="color_app_profiles_enabled_summary">應用程式位於前景時，使用為其選擇的色彩設定</string>
     <string name="color_app_profiles_title">個別應用程式設定</string>
     <string name="color_app_profiles_summary">關閉色彩增強功能，或為每個應用程式選擇色彩模式</string>
-    <string name="color_app_profile_default">螢幕色彩設定</string>
+    <string name="color_app_profile_default">跟隨螢幕色彩設定</string>
     <string name="video_enhance_title">影片畫質增強</string>
     <string name="video_enhance_summary">聯發科對硬體解碼影片的額外處理。若影片邊緣泛白、雜訊明顯或色彩異常，可將其關閉</string>
     <string name="video_enhance_on">開啟</string>
@@ -168,8 +168,8 @@
     <string name="perf_scheduling_title">效能排程</string>
     <string name="perf_summary">微調參數，發揮天璣晶片的最大效能</string>
     <string name="perf_enabled_title">依應用程式調整效能</string>
-    <string name="perf_enabled_summary">告知聯發科電源服務目前位於前景的應用程式，並套用其設定檔。具有廠商或建議設定檔的應用程式預設會使用該設定檔。</string>
-    <string name="category_perf_known_apps">具有設定檔的應用程式</string>
+    <string name="perf_enabled_summary">告知聯發科電源服務目前位於前景的應用程式，並套用其設定檔。已支援的應用程式預設會使用廠商或建議設定檔。</string>
+    <string name="category_perf_known_apps">已支援的應用程式</string>
     <string name="category_perf_other_apps">其他應用程式</string>
     <string name="perf_mode_title">設定檔</string>
     <string name="perf_mode_vendor">依照廠商設定</string>
@@ -188,7 +188,7 @@
     <string name="perf_preset_thermal">溫控策略 %1$d</string>
     <string name="perf_preset_cpu_max">CPU 最高頻率 %1$s</string>
     <string name="perf_preset_cpu_min">CPU 最低頻率 %1$s</string>
-    <string name="perf_preset_fpsgo">FPSGO 畫面更新率調節</string>
+    <string name="perf_preset_fpsgo">FPSGO 影格率調節</string>
     <plurals name="perf_preset_count">
         <item quantity="other">%1$d 項設定</item>
     </plurals>
@@ -196,12 +196,13 @@
     <string name="perf_category_camera">相機</string>
     <string name="perf_category_communication">通訊</string>
     <string name="perf_category_music">音樂</string>
-    <string name="perf_category_app_clone">應用程式副本</string>
+    <string name="perf_category_app_clone">應用程式分身</string>
     <string name="perf_category_benchmark">效能測試</string>
     <string name="perf_category_game">遊戲</string>
     <string name="perf_advanced_title">進階參數</string>
-    <string name="perf_advanced_summary">以預設集為基礎設定 CPU 頻率上限和下限，並鎖定刷新率</string>
+    <string name="perf_advanced_summary">以預設集為基礎設定 CPU 頻率上下限，並鎖定更新率</string>
     <string name="category_perf_cpu">CPU 頻率</string>
+    <string name="perf_cluster_all">CPU</string>
     <string name="perf_cluster_little">小核心</string>
     <string name="perf_cluster_medium">中核心</string>
     <string name="perf_cluster_big">大核心</string>
@@ -209,23 +210,22 @@
     <string name="perf_cpu_min_description">%1$s 最低頻率</string>
     <string name="perf_cpu_max_description">%1$s 最高頻率</string>
     <string name="perf_cpu_range_description">%1$s 頻率範圍</string>
-    <string name="perf_refresh_rate_title">鎖定刷新率</string>
+    <string name="perf_refresh_rate_title">鎖定更新率</string>
     <string name="perf_refresh_rate_none">未鎖定</string>
     <string name="perf_advanced_reset_title">還原為預設集設定</string>
 
-
     <string name="disclaimer_miravision_trademark">MediaTek 和 MiraVision 是聯發科技股份有限公司的商標。</string>
     <string name="disclaimer_dolby_trademark">杜比、杜比全景聲和雙 D 標誌是杜比實驗室授權公司的註冊商標。</string>
-    <string name="disclaimer_footer_notice">這些設定僅提供裝置原廠韌體內建功能的使用入口，不包含或修改任何專有軟體。</string>
+    <string name="disclaimer_footer_notice">本頁面僅提供裝置原廠韌體內建功能的設定入口，不包含也不修改任何專有軟體。</string>
     <string name="disclaimer_title">免責聲明</string>
     <string name="disclaimer_close">關閉</string>
-    <string name="disclaimer_miravision_message">這些設定由 LineageOS 社群開發者撰寫，與聯發科技或聯想並無關聯，亦未獲其背書或授權。\n\n影像處理由裝置隨附的聯發科專有元件執行。這些設定僅使用該等元件既有的介面；不包含、散布或修改這些元件。\n\n結果可能與原廠韌體不同。此功能以「現狀」提供，不提供任何形式的保證；使用風險由您自行承擔。\n\n所有商標均為各自所有者的財產。</string>
-    <string name="disclaimer_dolby_message">這些設定由 LineageOS 社群開發者撰寫，與杜比實驗室或聯想並無關聯，亦未獲其背書或授權。\n\n音訊處理由裝置隨附的杜比專有元件執行。這些設定僅使用該等元件既有的介面；不包含、散布或修改這些元件。\n\n結果可能與原廠韌體不同。此功能以「現狀」提供，不提供任何形式的保證；使用風險由您自行承擔。\n\n所有商標均為各自所有者的財產。</string>
+    <string name="disclaimer_miravision_message">本頁面由 LineageOS 社群開發者編寫，與聯發科技或聯想並無關聯，亦未獲其背書或授權。\n\n畫質處理由裝置隨附的聯發科專有元件執行。本頁面僅呼叫該等元件既有的介面來更改設定，不包含、散布或修改這些元件。\n\n顯示效果可能與原廠系統不同。本功能以「現狀」提供，不作任何保證；使用風險由您自行承擔。\n\n所有商標均為各自所有者的財產。</string>
+    <string name="disclaimer_dolby_message">本頁面由 LineageOS 社群開發者編寫，與杜比實驗室或聯想並無關聯，亦未獲其背書或授權。\n\n音效處理由裝置隨附的杜比專有元件執行。本頁面僅呼叫該等元件既有的介面來更改設定，不包含、散布或修改這些元件。\n\n音效可能與原廠系統不同。本功能以「現狀」提供，不作任何保證；使用風險由您自行承擔。\n\n所有商標均為各自所有者的財產。</string>
     <string name="tile_reading_low_refresh">閱讀模式 30 Hz</string>
     <string name="tile_touch_sensitivity">觸控靈敏度</string>
     <string name="tile_touch_sensitivity_low">防手掌誤觸</string>
     <string name="tile_touch_sensitivity_medium">標準</string>
-    <string name="tile_touch_sensitivity_high">增強跟手</string>
+    <string name="tile_touch_sensitivity_high">高靈敏</string>
     <string name="tile_smart_cover">磁吸保護套</string>
     <string name="tile_dolby">杜比全景聲</string>
     <string name="tile_dolby_app_note">設有專屬模式的應用程式在播放音訊時仍會使用該模式。</string>
@@ -249,7 +249,7 @@
     <string name="heat_protection_description">充電期間，如果電池溫度達到門檻溫度，且電量不低於最低電量，就會停止為電池充電，改由充電器直接為平板電腦供電，避免電池繼續升溫。溫度或電量低於設定值後會恢復充電。每 5 分鐘最多切換一次。</string>
     <string name="category_heat_protection_title">保護設定</string>
     <string name="heat_protection_min_level_title">最低電量</string>
-    <string name="heat_protection_min_level_summary">電量達 %1$d%% 以上時才會啟用</string>
+    <string name="heat_protection_min_level_summary">電量達 %1$d%% 或以上時生效</string>
     <string name="heat_protection_threshold_title">門檻溫度</string>
     <string name="heat_protection_threshold_low">低（39 °C）</string>
     <string name="heat_protection_threshold_medium">中（41 °C）</string>
